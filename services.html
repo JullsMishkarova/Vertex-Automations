@@ -1,1 +1,190 @@
-<!doctype html><html lang="bg"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Услуги | Vertex Automations</title><meta name="description" content="Софтуер, автоматизации, AI чат ботове, интеграции, CRM/ERP системи и уеб приложения от Vertex Automations."><link rel="icon" href="assets/logo-mark.jpeg"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="services.css"></head><body><header class="site-header"><a href="index.html#home" class="brand"><span class="brand-mark">V</span><span>VERTEX <small>AUTOMATIONS</small></span></a><div class="header-right"><nav class="nav"><a href="index.html#about">За нас</a><a href="services.html">Услуги</a><a href="index.html#projects">Проекти</a><a href="index.html#process">Процес</a><a href="index.html#contact">Контакти</a><a href="gallery.html">Галерия</a></nav><button class="menu-toggle">☰</button></div></header><main><section class="hero services-hero"><div class="hero-bg"></div><div class="hero-content reveal"><p class="eyebrow">Services</p><h1>Цялостни дигитални <span>решения</span></h1><p class="lead">Софтуер, автоматизации, интеграции и AI системи, изградени около реалните процеси на бизнеса.</p><div class="hero-actions"><a class="btn btn-primary" href="index.html#contact">Заявете консултация</a><a class="btn btn-ghost" href="gallery.html">Вижте решения</a></div></div></section><section class="section"><div class="section-head reveal"><p class="eyebrow">Обхват</p><h2>Не просто сайт. <span>Работеща система.</span></h2><p>Групирахме услугите така, че да е ясно какво правим, без да звучи като технологична супа, забъркана от човек с LinkedIn профил и прекалено самочувствие.</p></div><div class="services-grid"><article class="service-card reveal"><span>01</span><h3>Custom уеб приложения</h3><p>Портали, вътрешни системи, dashboards, клиентски панели, административни модули.</p></article><article class="service-card reveal"><span>02</span><h3>Автоматизации</h3><p>Заявки, имейли, документи, таблици, известия, статуси, повторяеми операции.</p></article><article class="service-card reveal"><span>03</span><h3>AI чат ботове</h3><p>PixelPilot и custom ботове за Messenger, Instagram, сайтове и онлайн магазини.</p></article><article class="service-card reveal"><span>04</span><h3>Интеграции</h3><p>Google Sheets, Supabase, Meta, API, CRM/ERP, имейл, форми и външни системи.</p></article><article class="service-card reveal"><span>05</span><h3>CRM / ERP системи</h3><p>Клиенти, склад, документи, фактури, задачи, продажби и справки.</p></article><article class="service-card reveal"><span>06</span><h3>Софтуерни продукти</h3><p>GarageOS, Vertex AccOS, PixelPilot и бъдещи вертикални решения за конкретни бизнеси.</p></article></div></section><section class="section cta-strip"><div><h2>Не виждате точната услуга?</h2><p>Кажете какъв процес ви бави. Ще измислим система, вместо поредния ръчен workaround от ада.</p></div><a class="btn btn-primary" href="index.html#contact">Изпратете запитване</a></section></main><footer class="footer">© <span id="year"></span> Vertex Automations. We build systems that work for you.</footer><script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelector('.menu-toggle')?.addEventListener('click',()=>document.querySelector('.nav')?.classList.toggle('open'));document.querySelectorAll('.reveal').forEach(e=>e.classList.add('visible'));</script></body></html>
+<!doctype html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Услуги | Vertex Automations</title>
+
+  <meta
+    name="description"
+    content="Vertex Automations разработва уеб приложения, автоматизации, AI чат ботове, интеграции, CRM и ERP системи според конкретните нужди на бизнеса."
+  />
+
+  <link rel="icon" href="assets/logo-mark.jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="services.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <a href="index.html#home" class="brand" aria-label="Vertex Automations">
+      <img
+        class="brand-logo"
+        src="assets/logo-mark.jpeg"
+        alt="Vertex Automations logo"
+      />
+
+      <span class="brand-text">
+        VERTEX
+        <small>AUTOMATIONS</small>
+      </span>
+    </a>
+
+    <div class="header-right">
+      <nav class="nav">
+        <a href="index.html#about">За нас</a>
+        <a href="services.html" class="active">Услуги</a>
+        <a href="index.html#projects">Проекти</a>
+        <a href="index.html#process">Процес</a>
+        <a href="index.html#contact">Контакти</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Отвори меню">
+        ☰
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="services-hero">
+      <div class="services-hero-overlay"></div>
+
+      <div class="services-hero-content">
+        <p class="eyebrow">Vertex Automations Services</p>
+
+        <h1>
+          Цялостни дигитални
+          <span>решения</span>
+        </h1>
+
+        <p class="lead">
+          Изработваме софтуерни решения според конкретните нужди на вашия
+          бизнес: уеб приложения, автоматизации, интеграции, AI системи и
+          вътрешни платформи.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="index.html#contact">
+            Заявете консултация
+          </a>
+
+          <a class="btn btn-ghost" href="index.html#projects">
+            Разгледайте проектите
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services-section">
+      <div class="section-head">
+        <p class="eyebrow">Обхват</p>
+
+        <h2>
+          Не просто сайт.
+          <span>Работеща система.</span>
+        </h2>
+
+        <p>
+          Създаваме решения, които оптимизират процеси, спестяват време и
+          дават по-добър контрол върху бизнеса. Не продаваме „още един сайт“,
+          а изграждаме инструмент, който върши работа.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3>Custom уеб приложения</h3>
+          <p>
+            Портали, административни панели, dashboards, клиентски зони,
+            вътрешни системи и специализирани бизнес приложения.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3>Автоматизации</h3>
+          <p>
+            Автоматизация на заявки, документи, имейли, таблици, известия,
+            статуси, задачи и повтарящи се операции.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3>AI чат ботове</h3>
+          <p>
+            PixelPilot и custom AI ботове за Messenger, Instagram, сайтове,
+            онлайн магазини и клиентско обслужване.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">04</span>
+          <h3>Интеграции</h3>
+          <p>
+            Свързване на Google Sheets, Supabase, Meta, API, CRM/ERP,
+            имейл системи, форми и външни платформи.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">05</span>
+          <h3>CRM / ERP системи</h3>
+          <p>
+            Управление на клиенти, склад, фактури, документи, задачи,
+            продажби, справки и вътрешни бизнес процеси.
+          </p>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">06</span>
+          <h3>Софтуерни продукти</h3>
+          <p>
+            GarageOS, Vertex AccOS, PixelPilot и бъдещи вертикални решения
+            за конкретни бизнеси и професионални ниши.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="solutions-strip">
+      <div>
+        <p class="eyebrow">Подход</p>
+        <h2>Системата се изгражда около вашия процес.</h2>
+        <p>
+          Първо разбираме как работи бизнесът ви, после проектираме решение,
+          което премахва излишните ръчни действия и прави процесите по-ясни.
+        </p>
+      </div>
+
+      <a class="btn btn-primary" href="index.html#contact">
+        Изпратете запитване
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Vertex Automations. We build systems that work
+    for you.
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.querySelector(".menu-toggle")?.addEventListener("click", () => {
+      document.querySelector(".nav")?.classList.toggle("open");
+    });
+  </script>
+</body>
+</html>
