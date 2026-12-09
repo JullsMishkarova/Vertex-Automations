@@ -1,5 +1,5 @@
 [build]
-  publish = "."
+  publish = "public"
 
 [[headers]]
   for = "/*"
@@ -10,5 +10,20 @@
 
 [[redirects]]
   from = "/thanks"
-  to = "/thank-you.html"
-  status = 200
+  to = "/contact.html"
+  status = 301
+
+[[redirects]]
+  from = "/thank-you.html"
+  to = "/contact.html"
+  status = 301
+
+[[redirects]]
+  from = "/gallery"
+  to = "/vertex-lab.html"
+  status = 301
+
+[[redirects]]
+  from = "/gallery.html"
+  to = "/vertex-lab.html"
+  status = 301
