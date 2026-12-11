@@ -54,9 +54,9 @@ def build(lang):
 
 for lang in ['bg','en']: build(lang)
 # Restore reviewed corporate homepages from dedicated source templates.
-for rel in [prefix + name + '.html' for prefix in ['', 'en/'] for name in ['index', 'services', 'contact', 'thank-you']]:
+for rel in [prefix + name + '.html' for prefix in ['', 'en/'] for name in ['index', 'services', 'contact', 'thank-you', 'projects']]:
     (OUT / rel).write_bytes((ROOT / 'corporate_templates' / rel).read_bytes())
-names=['index','services','vertex-lab','contact']+[p[0] for p in PRODUCTS]
+names=['index','services','vertex-lab','contact','projects']+[p[0] for p in PRODUCTS]
 urls=[DOMAIN+('/' if lang=='bg' else '/en/')+('' if n=='index' else n+'.html') for lang in ['bg','en'] for n in names]
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>',encoding='utf-8')
 (OUT/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+DOMAIN+'/sitemap.xml\n',encoding='utf-8')

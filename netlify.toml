@@ -15,10 +15,10 @@
 
 [[redirects]]
   from = "/gallery"
-  to = "/vertex-lab.html"
+  to = "/projects.html"
   status = 301
 
 [[redirects]]
   from = "/gallery.html"
-  to = "/vertex-lab.html"
+  to = "/projects.html"
   status = 301
