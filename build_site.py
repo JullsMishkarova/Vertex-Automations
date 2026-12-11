@@ -54,7 +54,7 @@ def build(lang):
 
 for lang in ['bg','en']: build(lang)
 # Restore reviewed corporate homepages from dedicated source templates.
-for rel in ['index.html', 'en/index.html']:
+for rel in [prefix + name + '.html' for prefix in ['', 'en/'] for name in ['index', 'services', 'contact', 'thank-you']]:
     (OUT / rel).write_bytes((ROOT / 'corporate_templates' / rel).read_bytes())
 names=['index','services','vertex-lab','contact']+[p[0] for p in PRODUCTS]
 urls=[DOMAIN+('/' if lang=='bg' else '/en/')+('' if n=='index' else n+'.html') for lang in ['bg','en'] for n in names]
