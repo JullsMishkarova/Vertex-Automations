@@ -53,6 +53,9 @@ def build(lang):
     page('404',t('Страницата не е намерена','Page not found'),t('Върнете се към Vertex Automations.','Return to Vertex Automations.'),f'<section class="page-hero"><p class="eyebrow">404</p><h1>{t("Тази страница<br>не е тук.","This page<br>is not here.")}</h1>{button("index",t("Към началото","Back to home"))}</section>')
 
 for lang in ['bg','en']: build(lang)
+# Restore reviewed corporate homepages from dedicated source templates.
+for rel in ['index.html', 'en/index.html']:
+    (OUT / rel).write_bytes((ROOT / 'corporate_templates' / rel).read_bytes())
 names=['index','services','vertex-lab','contact']+[p[0] for p in PRODUCTS]
 urls=[DOMAIN+('/' if lang=='bg' else '/en/')+('' if n=='index' else n+'.html') for lang in ['bg','en'] for n in names]
 (OUT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>',encoding='utf-8')
