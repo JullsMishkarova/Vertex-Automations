@@ -92,3 +92,86 @@
   }
   .corporate.vertex-home .home-partnership .large-text { max-width: 100%; }
 }
+
+/* Signature rotating Vertex mark in the company introduction. */
+.corporate.vertex-home #about { align-items: center; }
+.corporate.vertex-home #about .large-text { margin-bottom: 0; }
+.corporate.vertex-home .about-logo-stage {
+  width: min(100%, 350px);
+  aspect-ratio: 1.13;
+  position: relative;
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  perspective: 900px;
+  background: radial-gradient(ellipse at 50% 48%, rgba(32,152,214,.17) 0%, rgba(21,83,133,.07) 39%, transparent 72%);
+}
+.corporate.vertex-home .about-logo-rotor {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transform-style: preserve-3d;
+  animation: vertex-logo-turn 14s linear infinite;
+}
+.corporate.vertex-home .about-logo-layer {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  user-select: none;
+}
+.corporate.vertex-home .layer-front {
+  transform: translateZ(8px);
+  backface-visibility: hidden;
+}
+.corporate.vertex-home .layer-back {
+  transform: rotateY(180deg) translateZ(8px);
+  backface-visibility: hidden;
+}
+.corporate.vertex-home .layer-depth-1 { transform: translateZ(-4px); filter: brightness(.5); }
+.corporate.vertex-home .layer-depth-2 { transform: translateZ(0px); filter: brightness(.53); }
+.corporate.vertex-home .layer-depth-3 { transform: translateZ(4px); filter: brightness(.55); }
+@keyframes vertex-logo-turn {
+  from { transform: rotateY(-12deg); }
+  to { transform: rotateY(348deg); }
+}
+.corporate.vertex-home .about-logo-pause {
+  position: absolute; width: 1px; height: 1px;
+  clip-path: inset(50%); overflow: hidden;
+}
+.corporate.vertex-home .about-logo-control {
+  position: absolute; right: 6px; bottom: 6px;
+  z-index: 3; width: 30px; height: 30px;
+  border: 1px solid rgba(98,169,203,.35);
+  border-radius: 50%; display: grid; place-items: center;
+  cursor: pointer; color: var(--muted);
+  background: rgba(8,19,33,.65);
+}
+.corporate.vertex-home .about-logo-control span {
+  width: 9px; height: 10px;
+  border-inline: 2px solid currentColor;
+}
+.corporate.vertex-home .about-logo-pause:focus-visible + .about-logo-control {
+  outline: 2px solid var(--accent); outline-offset: 3px;
+}
+.corporate.vertex-home .about-logo-control:hover { color: var(--accent); border-color: var(--accent); }
+.corporate.vertex-home .about-logo-pause:checked ~ .about-logo-rotor { animation-play-state: paused; }
+.corporate.vertex-home .about-logo-pause:checked + .about-logo-control span {
+  width: 0; height: 0;
+  border: 5px solid transparent;
+  border-left: 8px solid currentColor;
+  border-right: 0;
+  margin-left: 2px;
+}
+@media (max-width: 720px) {
+  .corporate.vertex-home .about-logo-stage { width: min(100%, 265px); }
+  .corporate.vertex-home #about { gap: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .corporate.vertex-home .about-logo-rotor { animation: none; transform: rotateY(0deg); }
+  .corporate.vertex-home .about-logo-pause,
+  .corporate.vertex-home .about-logo-control { display: none; }
+}
