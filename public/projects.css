@@ -1,0 +1,61 @@
+/* Project portfolio only. Shared corporate styles remain unchanged. */
+.corporate.projects-page .project-intro {
+  padding: clamp(42px,6vw,82px) 6% 40px;
+  background: radial-gradient(ellipse at 82% 0%, #16354d 0%, transparent 58%);
+}
+.corporate.projects-page .project-intro h1 {
+  margin-bottom: 16px;
+  font-size: clamp(38px, 5vw, 65px);
+}
+.corporate.projects-page .project-intro .lead { max-width: 760px; margin-bottom: 0; }
+.corporate.projects-page .project-catalog {
+  max-width: 1180px; margin: 0 auto; padding: 48px 6% 72px;
+}
+.corporate.projects-page .project-group + .project-group { margin-top: 56px; }
+.corporate.projects-page .project-group > h2 {
+  margin: 0;
+  font-weight: 600; font-size: clamp(25px, 3vw, 34px);
+  letter-spacing: -.5px; color: var(--accent);
+  padding-bottom: 18px; border-bottom: 1px solid var(--line);
+}
+.corporate.projects-page .project-entry {
+  display: grid; grid-template-columns: minmax(0, 38%) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 50px); align-items: center;
+  padding: 30px 0; border-bottom: 1px solid var(--line);
+}
+.corporate.projects-page .project-visual {
+  margin: 0; display: flex; flex-direction: column; align-items: center;
+  min-width: 0;
+}
+.corporate.projects-page .project-visual img {
+  display: block; width: auto; height: auto; max-width: 100%; max-height: 330px;
+  object-fit: contain; border-radius: 12px; border: 1px solid var(--line);
+}
+.corporate.projects-page .project-visual figcaption {
+  font-size: 12px; line-height: 1.5; color: var(--muted); margin: 9px 0 0;
+}
+.corporate.projects-page .project-description { min-width: 0; }
+.corporate.projects-page .project-description h3 {
+  font-size: clamp(23px, 2.7vw, 32px); line-height: 1.2;
+  letter-spacing: -.5px; font-weight: 700; margin: 0 0 7px;
+  overflow-wrap: anywhere;
+}
+.corporate.projects-page .project-category {
+  color: var(--accent); font-size: 14px; font-weight: 600; margin: 0 0 13px;
+}
+.corporate.projects-page .project-summary {
+  font-size: 16px; line-height: 1.7; margin: 0 0 12px; color: var(--text);
+}
+.corporate.projects-page .project-features {
+  display: grid; gap: 5px; padding-left: 20px; margin: 0;
+  font-size: 15px; color: var(--muted);
+}
+.corporate.projects-page .project-features li::marker { color: var(--accent); }
+@media (max-width: 650px) {
+  .corporate.projects-page .project-intro { padding-bottom: 32px; }
+  .corporate.projects-page .project-catalog { padding: 32px 6% 50px; }
+  .corporate.projects-page .project-entry { grid-template-columns: minmax(0,1fr); gap: 20px; padding: 26px 0; }
+  .corporate.projects-page .project-visual { align-items: flex-start; }
+  .corporate.projects-page .project-visual img { max-height: 340px; }
+  .corporate.projects-page .project-group + .project-group { margin-top: 36px; }
+}
