@@ -67,7 +67,8 @@
   border-block: 1px solid var(--line);
   align-items: start;
 }
-.corporate.vertex-lab .lab-focus > div > p { color: #d3e2ef; }
+.corporate.vertex-lab .lab-focus-copy > p:not(.eyebrow) { color: #d3e2ef; }
+.corporate.vertex-lab .lab-focus-copy > .eyebrow { margin-bottom: 20px; }
 .corporate.vertex-lab .lab-focus .button.secondary { background: rgba(8,19,33,.48); border-color: #718da1; }
 .corporate.vertex-lab .lab-focus .button.secondary:hover { background: #19374b; }
 .corporate.lab-product { --project: var(--accent); }
@@ -100,6 +101,7 @@
   }
 }
 @media (max-width: 720px) {
+  .corporate.vertex-lab .lab-focus-visual { display: none; }
   .corporate.vertex-lab .lab-focus {
     min-height: 0;
     padding: 220px 6% 56px;
